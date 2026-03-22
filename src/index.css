@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+html, body {
+  margin: 0;
+  padding: 0;
+  /* Blokujemy natywne scrollowanie, app.jsx obsłuży całą widoczność touch-none */
+  overflow: hidden; 
+}
