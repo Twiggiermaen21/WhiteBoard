@@ -3,10 +3,6 @@ FROM node:20-alpine AS build
 
 WORKDIR /app
 
-# Akceptujemy klucz jako argument budowania
-ARG VITE_LIVEBLOCKS_PUBLIC_KEY
-ENV VITE_LIVEBLOCKS_PUBLIC_KEY=$VITE_LIVEBLOCKS_PUBLIC_KEY
-
 COPY package*.json ./
 RUN npm install
 

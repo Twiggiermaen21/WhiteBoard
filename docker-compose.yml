@@ -4,10 +4,6 @@ services:
   whiteboard:
     build:
       context: .
-      args:
-        - VITE_LIVEBLOCKS_PUBLIC_KEY=${VITE_LIVEBLOCKS_PUBLIC_KEY}
-    env_file:
-      - .env
     ports:
       - "8080:80"
     restart: always
